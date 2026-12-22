@@ -704,7 +704,8 @@ Apply Theorem 7.5 and the equivalence just proved in that extension. For the rel
 - *Irrational twists.* The twisted space H of [measurability.md](measurability.md) has no ONB in any model of ZF + CC(ℝ) where all sets of reals have the Baire property, or where all are Lebesgue measurable. The working notes (not included) use the selector principle of Remark 5.7 in 𝒩 to obtain an ONB for H and a Vitali set.
 
 **8.2 What fails and what remains.** As a consequence of Corollary 7.6 and §3.1, 𝒩 satisfies DC but not DC_{ω₁}. So ONB_C + DC does not imply DC_{ω₁}. Whether
-ONB_C implies countable choice in ZF stays open. Whether ONB_C implies BPI is open too: OP holds in
+ONB_C implies countable choice in ZF was left open here. *Added 2026-12-21:* it does not, see [theorem-cc.md](theorem-cc.md).
+Whether ONB_C implies BPI is open: OP holds in
 𝒩, but we do not know whether BPI does.
 
 **8.3 Formalization.** The consequence "ZF + DC + ONB_C does not prove AC" is formalized in Lean 4 for complex spaces, in
